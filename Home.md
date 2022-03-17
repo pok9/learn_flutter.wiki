@@ -36,8 +36,8 @@ Flutter มาพร้อมกับชุดวิดเจ็ตพื้น
 
 ด้านล่างนี้คือวิดเจ็ตง่ายๆ ที่รวมวิดเจ็ตเหล่านี้และวิดเจ็ตอื่นๆ:
 
-<img width="500" alt="2" src="https://user-images.githubusercontent.com/47868032/158815868-cba31f1d-e199-496f-a897-30c634435429.png">
 <img width="500" alt="3" src="https://user-images.githubusercontent.com/47868032/158815952-bcb521d4-208c-475a-a1bc-b7ad3bd03b30.png">
+<img width="500" alt="2" src="https://user-images.githubusercontent.com/47868032/158815868-cba31f1d-e199-496f-a897-30c634435429.png">
 
 
 
