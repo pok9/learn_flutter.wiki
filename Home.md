@@ -8,7 +8,7 @@
 
 # สวัสดีชาวโลก(Hello world)
 
-แอพ Flutter ขั้นต่ำเพียงเรียกใช้ฟังก์ชัน `runApp()` ด้วยวิดเจ็ต:
+แอพ Flutter ง่ายๆเพียงเรียกใช้ฟังก์ชัน `runApp()` ด้วยวิดเจ็ต:
 
 ![1](https://user-images.githubusercontent.com/47868032/158807003-2cf05da0-19de-42b9-ae48-857217a12efe.png)
 
