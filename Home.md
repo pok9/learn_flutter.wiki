@@ -37,7 +37,7 @@ Flutter มาพร้อมกับชุดวิดเจ็ตพื้น
 ด้านล่างนี้คือวิดเจ็ตง่ายๆ ที่รวมวิดเจ็ตเหล่านี้และวิดเจ็ตอื่นๆ:
 
 <img width="500" alt="2" src="https://user-images.githubusercontent.com/47868032/158815868-cba31f1d-e199-496f-a897-30c634435429.png">
-<img width="311" alt="2 1" src="https://user-images.githubusercontent.com/47868032/158998607-f12769ca-34db-4a5e-931c-26a86efe08f2.png">
+<img width="500" alt="2 1" src="https://user-images.githubusercontent.com/47868032/158998607-f12769ca-34db-4a5e-931c-26a86efe08f2.png">
 
 อย่าลืมมี `uses-material-design: true` รายการในส่วน `flutter` ของไฟล์ `pubspec.yaml` ของคุณ ช่วยให้คุณใช้ชุด`Material icons`ที่กำหนดไว้ล่วงหน้าได้ เป็นความคิดที่ดีที่จะรวมบรรทัดนี้ไว้ด้วยหากคุณใช้ไลบรารี่ Materials
 
