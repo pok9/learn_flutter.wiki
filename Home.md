@@ -39,6 +39,9 @@ Flutter มาพร้อมกับชุดวิดเจ็ตพื้น
 <img width="500" alt="2" src="https://user-images.githubusercontent.com/47868032/158815868-cba31f1d-e199-496f-a897-30c634435429.png">
 <img width="500" alt="3" src="https://user-images.githubusercontent.com/47868032/158815952-bcb521d4-208c-475a-a1bc-b7ad3bd03b30.png">
 
+อย่าลืมมี `uses-material-design: true` รายการในส่วน `flutter` ของไฟล์ `pubspec.yaml` ของคุณ ช่วยให้คุณใช้ชุด`Material icons`ที่กำหนดไว้ล่วงหน้าได้ เป็นความคิดที่ดีที่จะรวมบรรทัดนี้ไว้ด้วยหากคุณใช้ไลบรารี่ Materials
+
+![4](https://user-images.githubusercontent.com/47868032/158993320-3f2f8740-945a-4d79-8e31-b620124d73e5.png)
 
 
 
