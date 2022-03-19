@@ -69,8 +69,21 @@ Flutter มีวิดเจ็ตจำนวนหนึ่งที่ช่
 ![8](https://user-images.githubusercontent.com/47868032/159043360-42f5f27a-48ac-43a9-ae0f-e7d409e3f730.png)
 ![7](https://user-images.githubusercontent.com/47868032/159043379-80f4a16c-2fc9-4769-a4de-7bca00186514.png)
 
+วิดเจ็ต `GestureDetector` ไม่มีการแสดงภาพ แต่จะตรวจจับท่าทางสัมผัสที่ทำโดยผู้ใช้แทน เมื่อผู้ใช้แตะคอนเทนเนอร์(Container) `GestureDetector` จะเรียกใช้การเรียกกลับ(callback) `onTap()` ในกรณีนี้จะพิมพ์ข้อความไปยังคอนโซล คุณสามารถใช้ `GestureDetector` เพื่อตรวจจับท่าทางการป้อนข้อมูลที่หลากหลาย รวมถึงการแตะ ลาก และมาตราส่วน
+
+วิดเจ็ตจำนวนมากใช้ `GestureDetector` เพื่อให้มีการเรียกกลับ(callback)เพิ่มเติมสำหรับวิดเจ็ตอื่นๆ ตัวอย่างเช่น วิดเจ็ต `IconButton`, `ElevatedButton` และ `FloatingActionButton` มีการเรียกกลับ(callback) `onPressed()` ที่ทริกเกอร์เมื่อผู้ใช้แตะวิดเจ็ต
+
+# การเปลี่ยนวิดเจ็ตเพื่อตอบสนองต่ออินพุต
+
+จนถึงตอนนี้ หน้านี้ใช้เฉพาะstateless widgets, Stateless widgetsได้รับอาร์กิวเมนต์จากวิดเจ็ตหลัก ซึ่งจัดเก็บไว้ในตัวแปรสมาชิก final เมื่อวิดเจ็ตถูกขอให้ build() วิดเจ็ตจะใช้ค่าที่เก็บไว้เหล่านี้เพื่อรับอาร์กิวเมนต์ใหม่สำหรับวิดเจ็ตที่สร้างขึ้น
+
+เพื่อสร้างประสบการณ์ที่ซับซ้อนมากขึ้น ตัวอย่างเช่น เพื่อตอบสนองต่อข้อมูลของผู้ใช้ในรูปแบบที่น่าสนใจมากขึ้น แอปพลิเคชันมักมีสถิติบางอย่าง Flutter ใช้ `StatefulWidgets` เพื่อรวบรวมแนวคิดนี้ 
+`StatefulWidgets` เป็นวิดเจ็ตพิเศษที่รู้วิธีสร้างอ็อบเจ็กต์ `State` ซึ่งใช้เก็บสถานะ ลองพิจารณาตัวอย่างพื้นฐานนี้ โดยใช้ `ElevatedButton` ที่กล่าวถึงก่อนหน้านี้:
 
 
+<img width="400" alt="9 1" src="https://user-images.githubusercontent.com/47868032/159129184-ddd3310f-60a8-4f50-8495-06751f63a724.png">
+<img width="400" alt="9 2" src="https://user-images.githubusercontent.com/47868032/159129188-7e2755b5-21e8-476a-ad02-b12afa40af4a.png">
+<img width="500" alt="9 3" src="https://user-images.githubusercontent.com/47868032/159129191-d7499554-ff2f-402c-ba8b-59e83840b5eb.png">
 
 
 
