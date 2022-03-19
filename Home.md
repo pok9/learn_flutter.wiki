@@ -95,10 +95,16 @@ Flutter มีวิดเจ็ตจำนวนหนึ่งที่ช่
 <img width="400" alt="9 2" src="https://user-images.githubusercontent.com/47868032/159129188-7e2755b5-21e8-476a-ad02-b12afa40af4a.png">
 <img width="500" alt="10" src="https://user-images.githubusercontent.com/47868032/159129916-c83811d5-f116-4f04-8ec4-a832253a3fb0.png">
 
+สังเกตการสร้าง stateless widgets ใหม่ 2 อัน โดยแยกข้อกังวลในการแสดง ตัวนับออก `(CounterDisplay)` และเปลี่ยนตัวนับ `(CounterIncrementor)` อย่างหมดจด แม้ว่าผลลัพธ์สุทธิจะเหมือนกับตัวอย่างก่อนหน้านี้ การแยกความรับผิดชอบช่วยให้สามารถสรุปความซับซ้อนได้มากขึ้นในวิดเจ็ตแต่ละรายการ ในขณะที่ยังคงความเรียบง่ายในparen
+
+# รวมทุกอย่างไว้ด้วยกัน
+
+ต่อไปนี้คือตัวอย่างที่สมบูรณ์ยิ่งขึ้นซึ่งรวบรวมแนวคิดเหล่านี้: แอปพลิเคชั่นซื้อของตามสมมุติฐานแสดงผลิตภัณฑ์ต่างๆ ที่เสนอขาย และดูแลรถเข็นสำหรับซื้อตามที่ตั้งใจไว้ เริ่มต้นด้วยการกำหนดคลาสการนำเสนอ `ShoppingListItem:`
 
 
-
-
+<img width="400" alt="11 1" src="https://user-images.githubusercontent.com/47868032/159133105-679bb36a-e078-4a55-92ef-3040b7c13bb4.png">
+<img width="400" alt="11 2" src="https://user-images.githubusercontent.com/47868032/159133107-bd5eb058-b878-4185-8dd4-1e107eb695c6.png">
+<img width="500" alt="11 3" src="https://user-images.githubusercontent.com/47868032/159133111-6cfa1d46-4c77-4064-854a-5b3d8f277ab0.png">
 
 
 
