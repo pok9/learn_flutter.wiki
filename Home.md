@@ -112,3 +112,7 @@ Flutter มีวิดเจ็ตจำนวนหนึ่งที่ช่
 
 เมื่อparentได้รับการเรียกกลับ `onCartChanged` parentจะอัปเดตสถานะภายในซึ่งทริกเกอร์parentเพื่อสร้างและสร้างอินสแตนซ์ใหม่ของ `ShoppingListItem` ด้วยค่า `inCart` ใหม่ แม้ว่า parent จะสร้างอินสแตนซ์ใหม่ของ `ShoppingListItem` เมื่อสร้างใหม่ การดำเนินการนั้นราคาถูกเนื่องจากเฟรมเวิร์กเปรียบเทียบวิดเจ็ตที่สร้างขึ้นใหม่กับวิดเจ็ตที่สร้างไว้ก่อนหน้านี้ และใช้เฉพาะความแตกต่างกับ `RenderObject` พื้นฐาน
 
+<img width="400" alt="12 1" src="https://user-images.githubusercontent.com/47868032/159156363-5a4f778a-40a7-446b-89a9-aac8af933713.png">
+<img width="400" alt="12 2" src="https://user-images.githubusercontent.com/47868032/159156369-6f90fa14-1866-4a48-a045-c72644038feb.png">
+<img width="500" alt="12 3" src="https://user-images.githubusercontent.com/47868032/159156370-58fea876-3ed5-4502-9c1d-52fd36c97e6f.png">
+
